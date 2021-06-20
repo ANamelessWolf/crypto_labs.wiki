@@ -8,7 +8,8 @@ El cifrado de Vigenère fue encontrado por primera vez en el libro de 1553 _La c
 
 El cifrado es fácil de implementar y por muchos años se mantuvo intocable fue llamado _Le Chiffre Undechiffrable_(El código indescifrable). La seguridad del código se basa en que implementa los 26 vectores posibles del código César, siempre que se use el alfabeto con 26 letras en mayúsculas. Si se usa fuerza bruta el código es difícil de hackear, según la llave usada para encriptar el mensaje.
 
-Las posibles combinaciones para descifrar el mensaje se calculan con la formula `26^k` donde `k` es el tamaño de la llave. Para una llave de tamaño 7 el número de combinaciones haciende a 26^7, aproximadamente más de 8 billones.
+Las posibles combinaciones para descifrar el mensaje se calculan con la formula `26^k` donde `k` es el tamaño de la llave. Para una llave de tamaño 7 el número de combinaciones haciende a `26^7`, aproximadamente más de 8 mil millones de combinaciones.
 
-Fue hasta 1854 que el británico criptógrafo Charles Babbage logro descifrar el código. Babbage con su equipo de criptografía crearon una técnica de análisis de frecuencia publicada 100 años después en 1970s. 
+Fue hasta 1854 que el británico criptógrafo _Charles Babbage_ logro descifrar el código. _Babbage_ con su equipo de criptografía crearon una técnica de análisis de frecuencia publicada 100 años después en 1970s. 
 
+## Funcionamiento
